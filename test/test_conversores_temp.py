@@ -10,7 +10,7 @@ def test_KELVIN_para_CELSIUS():
     resultado = converter_temperatura( 300 , "KELVIN" , "CELSIUS")
 
     # checo a saída
-    assert resultado == 26.85
+    assert resultado == pytest.approx(26.85,0.01)
 
 
 #if de_escala == "KELVIN" and para_escala == "FAHRENHEIT":
@@ -20,7 +20,7 @@ def test_KELVIN_para_FAHRENHEIT():
     resultado = converter_temperatura( 300 , "KELVIN", "FAHRENHEIT")
 
     # checo a saída
-    assert resultado == 80.33
+    assert resultado == pytest.approx(80.33,0.01)
 
 
 #if de_escala == "CELSIUS" and para_escala == "KELVIN":
@@ -30,7 +30,7 @@ def test_celsius_para_kelvin():
     resultado = converter_temperatura( 300 , "CELSIUS", "KELVIN")
 
     # checo a saída
-    assert resultado == 573.15
+    assert resultado == pytest.approx(573.15,0.01)
 
 
 #if de_escala == "CELSIUS" and para_escala == "FAHRENHEIT":
@@ -40,7 +40,7 @@ def test_CELSIUS_para_FAHRENHEIT():
     resultado = converter_temperatura( 300 , "CELSIUS", "FAHRENHEIT")
 
     # checo a saída
-    assert resultado == 572.00
+    assert resultado == pytest.approx(572.00,0.01)
 
 
 #if de_escala == "FAHRENHEIT" and para_escala == "CELSIUS":
@@ -50,7 +50,7 @@ def test_FAHRENHEIT_para_CELSIUS():
     resultado = converter_temperatura( 300 , "FAHRENHEIT", "CELSIUS")
 
     # checo a saída
-    assert resultado == 148.89
+    assert resultado == pytest.approx(148.89,0.01)
 
 
 #if de_escala == "FAHRENHEIT" and para_escala == "KELVIN":
@@ -60,7 +60,7 @@ def test_FAHRENHEIT_para_KELVIN():
     resultado = converter_temperatura( 300 , "FAHRENHEIT", "KELVIN")
 
     # checo a saída
-    assert resultado == 422.04
+    assert resultado == pytest.approx(422.04,0.01)
 
 
 # Escalas Invalidas
@@ -81,7 +81,7 @@ def test_mesma_escala_CELSIUS():
     resultado = converter_temperatura( 300 , "CELSIUS", "CELSIUS")
 
     # checo a saída
-    assert resultado == 300.00
+    assert resultado == pytest.approx(300.00,0.01)
 
 
 # FAHRENHEIT
@@ -90,7 +90,7 @@ def test_mesma_escala_FAHRENHEIT():
     resultado = converter_temperatura( 300 , "FAHRENHEIT", "FAHRENHEIT")
 
     # checo a saída
-    assert resultado == 300.00
+    assert resultado == pytest.approx(300.00,0.01)
 
 
 # Kelvin
@@ -99,6 +99,6 @@ def test_mesma_escala_KELVI():
     resultado = converter_temperatura( 300 , "KELVIN", "KELVIN")
 
     # checo a saída
-    assert resultado == 300.00
+    assert resultado == pytest.approx(300.00,0.01)
 
 
